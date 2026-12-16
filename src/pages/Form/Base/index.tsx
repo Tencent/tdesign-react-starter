@@ -63,7 +63,13 @@ export default memo(() => {
                 label='合同名称'
                 name='name'
                 initialData={INITIAL_DATA.name}
-                rules={[{ required: true, message: '合同名称必填', type: 'error' }]}
+                rules={[
+                  {
+                    required: true,
+                    message: '合同名称必填',
+                    type: 'error',
+                  },
+                ]}
               >
                 <Input placeholder='请输入内容' />
               </FormItem>
@@ -157,7 +163,7 @@ export default memo(() => {
                 <Upload
                   onFail={handleFail}
                   tips='请上传pdf文件，大小在60M以内'
-                  action='//service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo'
+                  action='//1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo'
                 />
               </FormItem>
             </Col>
